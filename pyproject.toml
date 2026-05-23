@@ -1,0 +1,10 @@
+[project]
+name = "shiori"
+version = "0.1.0"
+description = "Shiori — your anime-inspired discord assistant."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+shiori = "shiori.__main__:main"
